@@ -1,0 +1,26 @@
+# --- Code::Blocks user-specific files ---
+*.layout
+*.depend
+*.cbp.*
+*.workspace.*
+
+# Keep the main .cbp file but ignore autosave backups
+!*.cbp
+
+# --- Build artifacts ---
+bin/
+obj/
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.o
+*.obj
+*.pdb
+*.idb
+
+# --- Precompiled headers ---
+*.gch
+*.pch
